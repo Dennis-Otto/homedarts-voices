@@ -43,7 +43,7 @@ Was du willst: in einer Kneipe abspielen, in einem Video verwenden, etwas Neues 
 
 ## Etwas klingt falsch?
 
-[Öffne ein Issue](https://github.com/Dennis-Otto/homedarts-voices/issues) mit der Stimme und den Worten, etwa „Thorsten, 180“, gern auf Deutsch. Eine bessere Version bekommt ein eigenes Release mit der nächsten Nummer.
+Ein Programm hat die Zahlen und die kurzen Ansagen angehört, aber noch niemand hat die niederländische, die französische und die spanische Stimme mit dem Ohr eines Muttersprachlers geprüft: Ist das deine Sprache, sag uns bitte Bescheid, wenn eine Ansage falsch klingt. [Öffne ein Issue](https://github.com/Dennis-Otto/homedarts-voices/issues) mit der Stimme, ihrer Nummer und den Worten, etwa „Thorsten 1, 180“, gern auf Deutsch. Eine bessere Version bekommt ein eigenes Release mit der nächsten Nummer.
 
 ## Teile eine eigene Stimme
 

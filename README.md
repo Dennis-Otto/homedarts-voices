@@ -43,7 +43,7 @@ Whatever you like: play them in a bar, use them in a video, make something new o
 
 ## Something sounds wrong?
 
-[Open an issue](https://github.com/Dennis-Otto/homedarts-voices/issues) with the voice and the words, such as "Cori, 180". A better version gets a release of its own, with the next number.
+A program has listened to the numbers and the short calls, but no native speaker has checked the Dutch, French and Spanish voices yet: if you are one, please tell us about every call that sounds wrong. [Open an issue](https://github.com/Dennis-Otto/homedarts-voices/issues) with the voice, its number and the words, such as "Cori 1, 180". A better version gets a release of its own, with the next number.
 
 ## Share a voice of your own
 
