@@ -29,16 +29,15 @@ A computer speaks here. It has learned that from people who have read books alou
 | **LJ Speech,** American English | Linda Johnson, for LibriVox. Keith Ito has made the [LJ Speech Dataset](https://keithito.com/LJ-Speech-Dataset/) of it | [Bryce Beattie](https://brycebeattie.com/files/tts/) | Public domain |
 | **davefx,** Spanish | Dave, for the [voice datasets](https://github.com/OHF-Voice/voice-datasets) of the Open Home Foundation | The Piper project, from its Flemish voice [rdh](https://github.com/r-dh/dutch-vl-tts) | CC0 |
 | **SIWIS,** French | A professional French speaker, for the [SIWIS French Speech Synthesis Database](https://datashare.ed.ac.uk/handle/10283/2353) by Junichi Yamagishi, Pierre-Edouard Honnet, Philip Garner and Alexandros Lazaridis | The Piper project, from a voice of the [Hi-Fi TTS dataset](https://www.openslr.org/109/) by Evelina Bakhturina, Vitaly Lavrukhin, Boris Ginsburg and Yang Zhang of NVIDIA | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| **MLS,** Dutch | A reader of LibriVox, from the [Multilingual LibriSpeech](https://www.openslr.org/94/) dataset by Vineel Pratap, Qiantong Xu, Anuroop Sriram, Gabriel Synnaeve and Ronan Collobert | The Piper project | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **Pim,** Dutch | Pim, for the [voice datasets](https://github.com/OHF-Voice/voice-datasets) of the Open Home Foundation | The Piper project, from its Flemish voice [rdh](https://github.com/r-dh/dutch-vl-tts) | CC0 |
 
 [Piper](https://github.com/OHF-Voice/piper1-gpl) speaks them all, with the voices from [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices). Are you one of these people, and something here isn't right for you? [Tell us](https://github.com/Dennis-Otto/homedarts-voices/issues).
 
 ## What may I do with them?
 
-Whatever you like: play them in a bar, use them in a video, make something new of them. For four of them, you have to say nothing. For the other two, add one line:
+Whatever you like: play them in a bar, use them in a video, make something new of them. For five of them, you have to say nothing. For **SIWIS,** add one line:
 
-- **SIWIS:** `Voice: HomeDarts, with Piper, from the SIWIS French Speech Synthesis Database and the Hi-Fi TTS dataset (CC BY 4.0)`
-- **MLS:** `Voice: HomeDarts, with Piper, from Multilingual LibriSpeech (CC BY 4.0)`
+`Voice: HomeDarts, with Piper, from the SIWIS French Speech Synthesis Database and the Hi-Fi TTS dataset (CC BY 4.0)`
 
 ## Something sounds wrong?
 

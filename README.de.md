@@ -29,16 +29,15 @@ Hier spricht ein Computer. Gelernt hat er es von Menschen, die stundenlang Büch
 | **LJ Speech,** amerikanisches Englisch | Linda Johnson für LibriVox. Keith Ito hat daraus den [LJ Speech Dataset](https://keithito.com/LJ-Speech-Dataset/) gemacht | [Bryce Beattie](https://brycebeattie.com/files/tts/) | Gemeinfrei |
 | **davefx,** Spanisch | Dave für die [Stimmdaten](https://github.com/OHF-Voice/voice-datasets) der Open Home Foundation | Das Projekt Piper, aus seiner flämischen Stimme [rdh](https://github.com/r-dh/dutch-vl-tts) | CC0 |
 | **SIWIS,** Französisch | Eine professionelle französische Stimme, für die [SIWIS French Speech Synthesis Database](https://datashare.ed.ac.uk/handle/10283/2353) von Junichi Yamagishi, Pierre-Edouard Honnet, Philip Garner und Alexandros Lazaridis | Das Projekt Piper, aus einer Stimme des [Hi-Fi TTS dataset](https://www.openslr.org/109/) von Evelina Bakhturina, Vitaly Lavrukhin, Boris Ginsburg und Yang Zhang von NVIDIA | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) |
-| **MLS,** Niederländisch | Eine Leserin oder ein Leser von LibriVox, aus dem Datensatz [Multilingual LibriSpeech](https://www.openslr.org/94/) von Vineel Pratap, Qiantong Xu, Anuroop Sriram, Gabriel Synnaeve und Ronan Collobert | Das Projekt Piper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) |
+| **Pim,** Niederländisch | Pim für die [Stimmdaten](https://github.com/OHF-Voice/voice-datasets) der Open Home Foundation | Das Projekt Piper, aus seiner flämischen Stimme [rdh](https://github.com/r-dh/dutch-vl-tts) | CC0 |
 
 [Piper](https://github.com/OHF-Voice/piper1-gpl) spricht sie alle, mit den Stimmen aus [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices). Du bist einer dieser Menschen, und hier ist etwas nicht in deinem Sinn? [Sag es uns](https://github.com/Dennis-Otto/homedarts-voices/issues).
 
 ## Was darf ich damit machen?
 
-Was du willst: in einer Kneipe abspielen, in einem Video verwenden, etwas Neues daraus machen. Bei vier von ihnen musst du nichts dazusagen. Bei den anderen beiden gehört eine Zeile dazu:
+Was du willst: in einer Kneipe abspielen, in einem Video verwenden, etwas Neues daraus machen. Bei fünf von ihnen musst du nichts dazusagen. Bei **SIWIS** gehört eine Zeile dazu:
 
-- **SIWIS:** `Stimme: HomeDarts, mit Piper, aus der SIWIS French Speech Synthesis Database und dem Hi-Fi TTS dataset (CC BY 4.0)`
-- **MLS:** `Stimme: HomeDarts, mit Piper, aus Multilingual LibriSpeech (CC BY 4.0)`
+`Stimme: HomeDarts, mit Piper, aus der SIWIS French Speech Synthesis Database und dem Hi-Fi TTS dataset (CC BY 4.0)`
 
 ## Etwas klingt falsch?
 
