@@ -11,6 +11,8 @@ Each says every call that HomeDarts has in its language, the *nice* and *cheeky*
 
 ## Load a voice
 
+You need HomeDarts 2.28.0 or newer.
+
 1. Tap the name of a voice above, and copy the address of the page that opens.
 2. In Home Assistant, open the settings of the caller and, under **Voice**, tap **Voices from others**. Only administrators see it.
 3. Paste the address, and tap **Look at it**, then **Listen**.

@@ -11,6 +11,8 @@ Jede spricht alle Ansagen, die HomeDarts in ihrer Sprache hat, dazu die Sprüche
 
 ## So lädst du eine Stimme
 
+Du brauchst HomeDarts 2.28.0 oder neuer.
+
 1. Tippe oben auf den Namen einer Stimme und kopiere die Adresse der Seite, die sich öffnet.
 2. Öffne in Home Assistant die Einstellungen des Callers und tippe unter **Stimme** auf **Stimmen von anderen**. Das sehen nur Administratoren.
 3. Füge die Adresse ein und tippe auf **Ansehen**, dann auf **Anhören**.
