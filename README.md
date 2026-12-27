@@ -1,0 +1,53 @@
+# Free voices for the caller of HomeDarts
+
+[Deutsch](README.de.md)
+
+The caller of [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedarts-for-autodarts) calls your darts in Home Assistant. These voices are for everybody who has no speech engine, or wants another one: you need no account and no key, they cost nothing, and once they are loaded, they work without the internet.
+
+<!-- voices -->
+<!-- end of voices -->
+
+Each says every call that HomeDarts has in its language, and the *nice* and *cheeky* sayings. The ones for adults, *no filter*, are in none of them.
+
+## Load a voice
+
+1. Tap the name of a voice above, and copy the address of the page that opens.
+2. In Home Assistant, open the settings of the caller and, under **Voice**, tap **Voices from others**. Only administrators see it.
+3. Paste the address, and tap **Look at it**, then **Listen**.
+4. If you like it, tap **Load this voice**, and save.
+
+**The names of your players** aren't in it, as nobody but you knows them. If you want to hear them, set up [Piper](https://www.home-assistant.io/integrations/piper/) in Home Assistant with the same voice. It is free and works at home, and HomeDarts then offers to add them.
+
+## Who is behind the voices
+
+A computer speaks here. It has learned that from people who have read books aloud for hours, and have given their recordings to everybody. **Not one of them has said these sentences,** the cheeky ones least of all. Thank you to all of them.
+
+| Voice | Who has read | Who has made a voice of it | Licence |
+| --- | --- | --- | --- |
+| **Thorsten,** German | Thorsten Müller, for his project [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice), in several moods | The Piper project, from its Flemish voice [rdh](https://github.com/r-dh/dutch-vl-tts) | CC0 |
+| **Cori,** British English | Cori Samuel, for [LibriVox](https://librivox.org) | [Bryce Beattie](https://brycebeattie.com/files/tts/) | Public domain |
+| **LJ Speech,** American English | Linda Johnson, for LibriVox. Keith Ito has made the [LJ Speech Dataset](https://keithito.com/LJ-Speech-Dataset/) of it | [Bryce Beattie](https://brycebeattie.com/files/tts/) | Public domain |
+| **davefx,** Spanish | Dave, for the [voice datasets](https://github.com/OHF-Voice/voice-datasets) of the Open Home Foundation | The Piper project, from its Flemish voice [rdh](https://github.com/r-dh/dutch-vl-tts) | CC0 |
+| **SIWIS,** French | A professional French speaker, for the [SIWIS French Speech Synthesis Database](https://datashare.ed.ac.uk/handle/10283/2353) by Junichi Yamagishi, Pierre-Edouard Honnet, Philip Garner and Alexandros Lazaridis | The Piper project, from a voice of the [Hi-Fi TTS dataset](https://www.openslr.org/109/) by Evelina Bakhturina, Vitaly Lavrukhin, Boris Ginsburg and Yang Zhang of NVIDIA | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| **MLS,** Dutch | A reader of LibriVox, from the [Multilingual LibriSpeech](https://www.openslr.org/94/) dataset by Vineel Pratap, Qiantong Xu, Anuroop Sriram, Gabriel Synnaeve and Ronan Collobert | The Piper project | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+[Piper](https://github.com/OHF-Voice/piper1-gpl) speaks them all, with the voices from [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices). Are you one of these people, and something here isn't right for you? [Tell us](https://github.com/Dennis-Otto/homedarts-voices/issues).
+
+## What may I do with them?
+
+Whatever you like: play them in a bar, use them in a video, make something new of them. For four of them, you have to say nothing. For the other two, add one line:
+
+- **SIWIS:** `Voice: HomeDarts, with Piper, from the SIWIS French Speech Synthesis Database and the Hi-Fi TTS dataset (CC BY 4.0)`
+- **MLS:** `Voice: HomeDarts, with Piper, from Multilingual LibriSpeech (CC BY 4.0)`
+
+## Something sounds wrong?
+
+[Open an issue](https://github.com/Dennis-Otto/homedarts-voices/issues) with the voice and the words, such as "Cori, 180". A better version gets a release of its own, with the next number.
+
+## Share a voice of your own
+
+[This template](https://github.com/Dennis-Otto/homedarts-voice-template) leads you through it in ten minutes. You don't have to know GitHub.
+
+## Licence
+
+Each voice has the licence that is in the table. The other files here are [MIT-0](LICENSE).

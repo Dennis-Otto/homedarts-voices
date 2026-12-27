@@ -1,0 +1,13 @@
+# Once a month at most, GitHub offers newer versions of the tools that the workflow uses, in one pull
+# request. Press "Merge": the next voice that you share uses them.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      tools:
+        patterns: ["*"]

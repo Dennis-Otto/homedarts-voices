@@ -1,0 +1,160 @@
+# Starts by itself when you publish a release. It looks at the voice with the very code with which
+# HomeDarts loads it, puts its files into the release and writes the page of the voice. If something
+# is wrong, the release becomes a draft again, and the summary of the run says what to do. There is
+# nothing here that you have to change.
+name: Share my voice
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: The tag of a release that you want to share once more, such as 1
+        type: string
+        required: true
+
+permissions: {}
+
+# One release after the other, but several voices side by side: GitHub would drop all but one of
+# those that wait.
+concurrency:
+  group: share-${{ github.event.release.tag_name || inputs.tag }}
+
+env:
+  TAG: ${{ github.event.release.tag_name || inputs.tag }}
+
+jobs:
+  check:
+    name: Is it all right?
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14"
+
+      # The newest release, so the check knows every call that there is. GitHub confirms that HomeDarts
+      # has built it, before anything of it runs.
+      - name: Get the check from HomeDarts
+        env:
+          HOMEDARTS: Dennis-Otto/homedarts-for-autodarts
+        run: |
+          gh release download --repo "$HOMEDARTS" --pattern homedarts.zip --dir "$RUNNER_TEMP"
+          gh attestation verify "$RUNNER_TEMP/homedarts.zip" --repo "$HOMEDARTS"
+          unzip -q "$RUNNER_TEMP/homedarts.zip" -d "$RUNNER_TEMP/homedarts"
+
+      - name: Look at the voice
+        run: |
+          mkdir "$RUNNER_TEMP/release"
+          if [ "$(gh release view "$TAG" --json isImmutable --jq .isImmutable)" = true ]; then
+            echo "::error::GitHub lets nobody add the files to this release. In the settings of your repository, under Releases, switch \"release immutability\" off, and publish the voice with another tag."
+            exit 1
+          fi
+          # A release without a file is for the check, which says what is missing.
+          if [ "$(gh release view "$TAG" --json assets --jq '.assets | length')" -gt 0 ]; then
+            gh release download "$TAG" --dir "$RUNNER_TEMP/release"
+          fi
+          python .github/voice/voice.py check "$RUNNER_TEMP/release" "$RUNNER_TEMP/voice" --homedarts "$RUNNER_TEMP/homedarts"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: voice
+          path: ${{ runner.temp }}/voice/
+          retention-days: 1
+
+  share:
+    name: Share it
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # the files of the release, and the page of the voice
+      id-token: write # GitHub's word that this workflow has checked the files
+      attestations: write # the same
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: voice
+          path: ${{ runner.temp }}/voice
+
+      # Whoever wants to can see that these files have passed this check.
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: ${{ runner.temp }}/voice/*
+
+      - name: Put its files into the release
+        run: |
+          voice="$RUNNER_TEMP/voice"
+          # The card goes last: with it, HomeDarts finds the voice.
+          find "$voice" -type f ! -name voice.json -exec gh release upload "$TAG" --clobber {} +
+          gh release upload "$TAG" --clobber "$voice/voice.json"
+          # What HomeDarts has packed around them has done its work.
+          gh release view "$TAG" --json assets --jq '.assets[].name' | while IFS= read -r file; do
+            case "$file" in
+              voice.zip) ;;
+              *.zip) gh release delete-asset "$TAG" "$file" --yes ;;
+            esac
+          done
+
+      - name: Write its page
+        run: |
+          page="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/tag/$TAG"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
+          # Another voice may write the page at the same moment: then it is written once more, on top.
+          for try in 1 2 3 4 5 none; do
+            if [ "$try" = none ]; then
+              echo "::error::The voice is shared, but its page couldn't be written. Open Actions, Share my voice, Run workflow, and enter the tag of the release."
+              exit 1
+            fi
+            git fetch --quiet origin "$BRANCH"
+            git reset --quiet --hard FETCH_HEAD
+            python3 .github/voice/voice.py tell "$RUNNER_TEMP/voice" . --page "$page"
+            if [ -z "$(git status --porcelain)" ]; then break; fi
+            git add --all
+            git commit --quiet --message "Share $(jq -r .name "$RUNNER_TEMP/voice/voice.json")"
+            if git push --quiet origin "HEAD:$BRANCH"; then break; fi
+            sleep "$((try * 3))"
+          done
+          {
+            echo "## Your voice is shared"
+            echo
+            echo "People load it with this address: \`$GITHUB_SERVER_URL/$GITHUB_REPOSITORY\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  back:
+    name: Take it back
+    needs: check
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # the release, to make it a draft
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Make the release a draft again
+        run: |
+          gh release edit "$TAG" --draft
+          {
+            echo "## The release is a draft again, so nobody loads the voice"
+            echo
+            echo "What is wrong stands above. Open [your releases]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases), select the pencil beside the draft, put the right file in place of the old one, and publish it once more."
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,53 @@
+# Freie Stimmen für den Caller von HomeDarts
+
+[English](README.md)
+
+Der Caller von [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedarts-for-autodarts) sagt deine Darts in Home Assistant an. Diese Stimmen sind für alle, die keine Sprachausgabe haben oder eine andere wollen: Du brauchst kein Konto und keinen Schlüssel, sie kosten nichts, und einmal geladen, gehen sie ohne Internet.
+
+<!-- voices -->
+<!-- end of voices -->
+
+Jede spricht alle Ansagen, die HomeDarts in ihrer Sprache hat, dazu die Sprüche der Stufen *Nett* und *Frech*. Die für Erwachsene, *Ohne Filter*, sind in keiner.
+
+## So lädst du eine Stimme
+
+1. Tippe oben auf den Namen einer Stimme und kopiere die Adresse der Seite, die sich öffnet.
+2. Öffne in Home Assistant die Einstellungen des Callers und tippe unter **Stimme** auf **Stimmen von anderen**. Das sehen nur Administratoren.
+3. Füge die Adresse ein und tippe auf **Ansehen**, dann auf **Anhören**.
+4. Gefällt sie dir, tippe auf **Diese Stimme laden** und speichere.
+
+**Die Namen deiner Spieler** sind nicht dabei, denn die kennst nur du. Willst du sie hören, richte in Home Assistant [Piper](https://www.home-assistant.io/integrations/piper/) mit derselben Stimme ein. Es ist kostenlos und läuft bei dir zu Hause, und HomeDarts bietet dann an, sie zu ergänzen.
+
+## Wer hinter den Stimmen steht
+
+Hier spricht ein Computer. Gelernt hat er es von Menschen, die stundenlang Bücher vorgelesen und ihre Aufnahmen allen geschenkt haben. **Keiner von ihnen hat diese Sätze gesagt,** die frechen schon gar nicht. Danke an sie alle.
+
+| Stimme | Wer gelesen hat | Wer eine Stimme daraus gemacht hat | Lizenz |
+| --- | --- | --- | --- |
+| **Thorsten,** Deutsch | Thorsten Müller für sein Projekt [Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice), in mehreren Stimmungen | Das Projekt Piper, aus seiner flämischen Stimme [rdh](https://github.com/r-dh/dutch-vl-tts) | CC0 |
+| **Cori,** britisches Englisch | Cori Samuel für [LibriVox](https://librivox.org) | [Bryce Beattie](https://brycebeattie.com/files/tts/) | Gemeinfrei |
+| **LJ Speech,** amerikanisches Englisch | Linda Johnson für LibriVox. Keith Ito hat daraus den [LJ Speech Dataset](https://keithito.com/LJ-Speech-Dataset/) gemacht | [Bryce Beattie](https://brycebeattie.com/files/tts/) | Gemeinfrei |
+| **davefx,** Spanisch | Dave für die [Stimmdaten](https://github.com/OHF-Voice/voice-datasets) der Open Home Foundation | Das Projekt Piper, aus seiner flämischen Stimme [rdh](https://github.com/r-dh/dutch-vl-tts) | CC0 |
+| **SIWIS,** Französisch | Eine professionelle französische Stimme, für die [SIWIS French Speech Synthesis Database](https://datashare.ed.ac.uk/handle/10283/2353) von Junichi Yamagishi, Pierre-Edouard Honnet, Philip Garner und Alexandros Lazaridis | Das Projekt Piper, aus einer Stimme des [Hi-Fi TTS dataset](https://www.openslr.org/109/) von Evelina Bakhturina, Vitaly Lavrukhin, Boris Ginsburg und Yang Zhang von NVIDIA | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) |
+| **MLS,** Niederländisch | Eine Leserin oder ein Leser von LibriVox, aus dem Datensatz [Multilingual LibriSpeech](https://www.openslr.org/94/) von Vineel Pratap, Qiantong Xu, Anuroop Sriram, Gabriel Synnaeve und Ronan Collobert | Das Projekt Piper | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) |
+
+[Piper](https://github.com/OHF-Voice/piper1-gpl) spricht sie alle, mit den Stimmen aus [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices). Du bist einer dieser Menschen, und hier ist etwas nicht in deinem Sinn? [Sag es uns](https://github.com/Dennis-Otto/homedarts-voices/issues).
+
+## Was darf ich damit machen?
+
+Was du willst: in einer Kneipe abspielen, in einem Video verwenden, etwas Neues daraus machen. Bei vier von ihnen musst du nichts dazusagen. Bei den anderen beiden gehört eine Zeile dazu:
+
+- **SIWIS:** `Stimme: HomeDarts, mit Piper, aus der SIWIS French Speech Synthesis Database und dem Hi-Fi TTS dataset (CC BY 4.0)`
+- **MLS:** `Stimme: HomeDarts, mit Piper, aus Multilingual LibriSpeech (CC BY 4.0)`
+
+## Etwas klingt falsch?
+
+[Öffne ein Issue](https://github.com/Dennis-Otto/homedarts-voices/issues) mit der Stimme und den Worten, etwa „Thorsten, 180“, gern auf Deutsch. Eine bessere Version bekommt ein eigenes Release mit der nächsten Nummer.
+
+## Teile eine eigene Stimme
+
+[Diese Vorlage](https://github.com/Dennis-Otto/homedarts-voice-template) führt dich in zehn Minuten hindurch. GitHub musst du dafür nicht kennen.
+
+## Lizenz
+
+Jede Stimme hat die Lizenz, die in der Tabelle steht. Die anderen Dateien hier stehen unter [MIT-0](LICENSE).
