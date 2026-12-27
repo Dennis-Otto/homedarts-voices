@@ -7,7 +7,7 @@ The caller of [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedarts
 <!-- voices -->
 <!-- end of voices -->
 
-Each says every call that HomeDarts has in its language, and the *nice* and *cheeky* sayings. The ones for adults, *no filter*, are in none of them.
+Each says every call that HomeDarts has in its language, the *nice* and *cheeky* sayings, and the sentences of the host, from the welcome to the good night. The ones for adults, *no filter*, are in none of them.
 
 ## Load a voice
 

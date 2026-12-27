@@ -7,7 +7,7 @@ Der Caller von [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedart
 <!-- voices -->
 <!-- end of voices -->
 
-Jede spricht alle Ansagen, die HomeDarts in ihrer Sprache hat, dazu die Sprüche der Stufen *Nett* und *Frech*. Die für Erwachsene, *Ohne Filter*, sind in keiner.
+Jede spricht alle Ansagen, die HomeDarts in ihrer Sprache hat, dazu die Sprüche der Stufen *Nett* und *Frech* und die Sätze des Moderators, von der Begrüßung bis zur guten Nacht. Die für Erwachsene, *Ohne Filter*, sind in keiner.
 
 ## So lädst du eine Stimme
 
