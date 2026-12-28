@@ -1,0 +1,22 @@
+{
+ "homedarts_voice": 1,
+ "name": "SIWIS",
+ "language": "fr_FR",
+ "author": "HomeDarts",
+ "licence": "CC-BY-4.0",
+ "credit": "The SIWIS French Speech Synthesis Database, and the Hi-Fi TTS dataset of NVIDIA",
+ "engine": "wyoming",
+ "voice": "fr_FR-siwis-medium",
+ "feeling": "lively",
+ "unfiltered": false,
+ "calls": 1414,
+ "size": 25670302,
+ "unpacked": 25648608,
+ "sha256": "5975dfcdefdbcce0c7f1cc01b28bc3eb468f63159a41e70d2a1f13d684d1c8aa",
+ "samples": {
+  "sample-1.mp3": "3a3ecb5cda12913d5bcc8ea7d69c14f77ea556632019c672c200573bb9c739e5",
+  "sample-2.mp3": "66f644cbe06803b7c20a5563f1f7b0b144b15f4351f804e0f194f34b135e6906",
+  "sample-3.mp3": "74727cc7024db06364113d1ea35c6c250728983d810dc35a75dcad861e3ed7a2"
+ },
+ "page": "https://github.com/Dennis-Otto/homedarts-voices/releases/tag/siwis-1"
+}
