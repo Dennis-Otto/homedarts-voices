@@ -15,16 +15,18 @@ The caller of [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedarts
 | [Thorsten](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/thorsten-1) | German | [1](voices/thorsten-de-de/sample-1.mp3) · [2](voices/thorsten-de-de/sample-2.mp3) · [3](voices/thorsten-de-de/sample-3.mp3) | 1647 (29.0 MB) | Piper, de\_DE-thorsten\_emotional-medium, an AI<br>The voice behind it: Thorsten Müller, Thorsten-Voice | [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 <!-- end of voices -->
 
-Each says every call that HomeDarts has in its language, the *nice* and *cheeky* sayings, the sentences of the host, from the welcome to the good night, and what the caller remembers of earlier evenings. The sayings for adults, *no filter*, are in none of them. The dialogues of two commentators are in there already: you hear them once HomeDarts has its second commentator, in one of the next versions.
+Each says every call that HomeDarts has in its language, the *nice* and *cheeky* sayings, the sentences of the host, from the welcome to the good night, those for a birthday, and what the caller remembers of earlier evenings. The sayings for adults, *no filter*, are in none of them. The dialogues of the two commentators are in there as well.
 
 ## Load a voice
 
-You need HomeDarts 2.30.0 or newer.
+You need HomeDarts 2.31.0 or newer. Update it first: 2.30 leaves the birthdays out, and they don't follow by themselves.
 
 1. Tap the name of a voice above, and copy the address of the page that opens.
 2. In Home Assistant, open the settings of the caller and, under **Voice**, tap **Voices from others**. Only administrators see it.
 3. Paste the address, and tap **Look at it**, then **Listen**.
 4. If you like it, tap **Load this voice**, and save.
+
+**You have one of them already?** In the settings of the caller, tap **More** beside the voice, then **Look for a newer version** and **Load the new version**. You get what is new in it. Your own files and the names of your players stay.
 
 **The names of your players** aren't in it, as nobody but you knows them. If you want to hear them, set up [Piper](https://www.home-assistant.io/integrations/piper/) in Home Assistant with the same voice. It is free and works at home, and HomeDarts then offers to add them.
 

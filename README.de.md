@@ -15,16 +15,18 @@ Der Caller von [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedart
 | [Thorsten](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/thorsten-1) | Deutsch | [1](voices/thorsten-de-de/sample-1.mp3) · [2](voices/thorsten-de-de/sample-2.mp3) · [3](voices/thorsten-de-de/sample-3.mp3) | 1647 (29,0 MB) | Piper, de\_DE-thorsten\_emotional-medium, eine KI<br>Die Stimme dahinter: Thorsten Müller, Thorsten-Voice | [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 <!-- end of voices -->
 
-Jede spricht alle Ansagen, die HomeDarts in ihrer Sprache hat, dazu die Sprüche der Stufen *Nett* und *Frech*, die Sätze des Moderators, von der Begrüßung bis zur guten Nacht, und das, was der Caller noch von früheren Abenden weiß. Die Sprüche für Erwachsene, *Ohne Filter*, sind in keiner. Die Dialoge zweier Kommentatoren sind schon mit drin: Du hörst sie, sobald HomeDarts seinen zweiten Kommentator hat, in einer der nächsten Versionen.
+Jede spricht alle Ansagen, die HomeDarts in ihrer Sprache hat, dazu die Sprüche der Stufen *Nett* und *Frech*, die Sätze des Moderators, von der Begrüßung bis zur guten Nacht, die für einen Geburtstag und das, was der Caller noch von früheren Abenden weiß. Die Sprüche für Erwachsene, *Ohne Filter*, sind in keiner. Auch die Dialoge der beiden Kommentatoren sind mit drin.
 
 ## So lädst du eine Stimme
 
-Du brauchst HomeDarts 2.30.0 oder neuer.
+Du brauchst HomeDarts 2.31.0 oder neuer. Aktualisiere es zuerst: 2.30 lässt die Geburtstage weg, und sie kommen nicht von selbst nach.
 
 1. Tippe oben auf den Namen einer Stimme und kopiere die Adresse der Seite, die sich öffnet.
 2. Öffne in Home Assistant die Einstellungen des Callers und tippe unter **Stimme** auf **Stimmen von anderen**. Das sehen nur Administratoren.
 3. Füge die Adresse ein und tippe auf **Ansehen**, dann auf **Anhören**.
 4. Gefällt sie dir, tippe auf **Diese Stimme laden** und speichere.
+
+**Du hast schon eine davon?** Tippe in den Einstellungen des Callers neben der Stimme auf **Mehr**, dann auf **Nach neuer Version sehen** und auf **Neue Version laden**. Du bekommst, was darin neu ist. Deine eigenen Dateien und die Namen deiner Spieler bleiben.
 
 **Die Namen deiner Spieler** sind nicht dabei, denn die kennst nur du. Willst du sie hören, richte in Home Assistant [Piper](https://www.home-assistant.io/integrations/piper/) mit derselben Stimme ein. Es ist kostenlos und läuft bei dir zu Hause, und HomeDarts bietet dann an, sie zu ergänzen.
 
