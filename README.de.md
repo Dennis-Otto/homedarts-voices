@@ -7,11 +7,11 @@ Der Caller von [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedart
 <!-- voices -->
 <!-- end of voices -->
 
-Jede spricht alle Ansagen, die HomeDarts in ihrer Sprache hat, dazu die Sprüche der Stufen *Nett* und *Frech* und die Sätze des Moderators, von der Begrüßung bis zur guten Nacht. Die für Erwachsene, *Ohne Filter*, sind in keiner.
+Jede spricht alle Ansagen, die HomeDarts in ihrer Sprache hat, dazu die Sprüche der Stufen *Nett* und *Frech*, die Sätze des Moderators, von der Begrüßung bis zur guten Nacht, und das, was der Caller noch von früheren Abenden weiß. Die Sprüche für Erwachsene, *Ohne Filter*, sind in keiner. Die Dialoge zweier Kommentatoren sind schon mit drin: Du hörst sie, sobald HomeDarts seinen zweiten Kommentator hat, in einer der nächsten Versionen.
 
 ## So lädst du eine Stimme
 
-Du brauchst HomeDarts 2.28.0 oder neuer.
+Du brauchst HomeDarts 2.30.0 oder neuer.
 
 1. Tippe oben auf den Namen einer Stimme und kopiere die Adresse der Seite, die sich öffnet.
 2. Öffne in Home Assistant die Einstellungen des Callers und tippe unter **Stimme** auf **Stimmen von anderen**. Das sehen nur Administratoren.

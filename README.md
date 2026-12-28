@@ -7,11 +7,11 @@ The caller of [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedarts
 <!-- voices -->
 <!-- end of voices -->
 
-Each says every call that HomeDarts has in its language, the *nice* and *cheeky* sayings, and the sentences of the host, from the welcome to the good night. The ones for adults, *no filter*, are in none of them.
+Each says every call that HomeDarts has in its language, the *nice* and *cheeky* sayings, the sentences of the host, from the welcome to the good night, and what the caller remembers of earlier evenings. The sayings for adults, *no filter*, are in none of them. The dialogues of two commentators are in there already: you hear them once HomeDarts has its second commentator, in one of the next versions.
 
 ## Load a voice
 
-You need HomeDarts 2.28.0 or newer.
+You need HomeDarts 2.30.0 or newer.
 
 1. Tap the name of a voice above, and copy the address of the page that opens.
 2. In Home Assistant, open the settings of the caller and, under **Voice**, tap **Voices from others**. Only administrators see it.
