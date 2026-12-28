@@ -9,14 +9,14 @@
  "voice": "en_GB-cori-high",
  "feeling": "lively",
  "unfiltered": false,
- "calls": 1565,
- "size": 30072686,
- "unpacked": 30045463,
- "sha256": "ef1df64a9b786235da4332ff35b5c97a87ef4b497a592b17aef98f183468e737",
+ "calls": 1594,
+ "size": 30982028,
+ "unpacked": 30954263,
+ "sha256": "f9cf5a8d835f4af9da4503a1313a161cdb613fb16b50b980f5e174cc00a29f70",
  "samples": {
   "sample-1.mp3": "3c1c97a1882682ba7baddde12f0ad70b9386c3e9c6cbd92b0f7472a0ae8f43cd",
   "sample-2.mp3": "f1150c0fc12f349433c44bc7ee5bf5f1295cb869a8f2da14505739a5507e95b4",
   "sample-3.mp3": "f7fee666cf571043406e96ca401801018a8b5fc1e3d6cdc3441289616d02b483"
  },
- "page": "https://github.com/Dennis-Otto/homedarts-voices/releases/tag/cori-1"
+ "page": "https://github.com/Dennis-Otto/homedarts-voices/releases/tag/cori-2"
 }
