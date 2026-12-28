@@ -5,6 +5,9 @@
 The caller of [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedarts-for-autodarts) calls your darts in Home Assistant. These voices are for everybody who has no speech engine, or wants another one: you need no account and no key, they cost nothing, and once they are loaded, they work without the internet.
 
 <!-- voices -->
+| Voice | Language | Listen | Calls | Who speaks | Licence |
+| --- | --- | --- | --- | --- | --- |
+| [Thorsten](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/thorsten-1) | German | [1](voices/thorsten-de-de/sample-1.mp3) · [2](voices/thorsten-de-de/sample-2.mp3) · [3](voices/thorsten-de-de/sample-3.mp3) | 1647 (29.0 MB) | Piper, de\_DE-thorsten\_emotional-medium, an AI<br>The voice behind it: Thorsten Müller, Thorsten-Voice | [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 <!-- end of voices -->
 
 Each says every call that HomeDarts has in its language, the *nice* and *cheeky* sayings, the sentences of the host, from the welcome to the good night, and what the caller remembers of earlier evenings. The sayings for adults, *no filter*, are in none of them. The dialogues of two commentators are in there already: you hear them once HomeDarts has its second commentator, in one of the next versions.

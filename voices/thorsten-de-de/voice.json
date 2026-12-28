@@ -1,0 +1,22 @@
+{
+ "homedarts_voice": 1,
+ "name": "Thorsten",
+ "language": "de_DE",
+ "author": "HomeDarts",
+ "licence": "CC0-1.0",
+ "credit": "Thorsten Müller, Thorsten-Voice",
+ "engine": "wyoming",
+ "voice": "de_DE-thorsten_emotional-medium",
+ "feeling": "lively",
+ "unfiltered": false,
+ "calls": 1647,
+ "size": 29006742,
+ "unpacked": 28984103,
+ "sha256": "eee0c22629afccfaff88aff6c7710063399840d34aad013b29c9950c178c9d59",
+ "samples": {
+  "sample-1.mp3": "44a77a1239594548d9d4d160ac551381e647b979e31e87e6d4c454ffe494c928",
+  "sample-2.mp3": "efadbf5aba7fd41844acaac42fd13caddfebf2fba19770d8049b9da4a5a6a123",
+  "sample-3.mp3": "13b752fcc017d96e701f63a05b50b908d4bfa0b2029723a627464eeb69ab2ab2"
+ },
+ "page": "https://github.com/Dennis-Otto/homedarts-voices/releases/tag/thorsten-1"
+}
