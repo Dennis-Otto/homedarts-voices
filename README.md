@@ -8,6 +8,7 @@ The caller of [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedarts
 | Voice | Language | Listen | Calls | Who speaks | Licence |
 | --- | --- | --- | --- | --- | --- |
 | [davefx](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/davefx-1) | Spanish | [1](voices/davefx-es-es/sample-1.mp3) · [2](voices/davefx-es-es/sample-2.mp3) · [3](voices/davefx-es-es/sample-3.mp3) | 1419 (28.5 MB) | Piper, es\_ES-davefx-medium, an AI<br>The voice behind it: davefx, OHF-Voice | [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [LJ Speech](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/ljspeech-1) | English | [1](voices/lj-speech-en-us/sample-1.mp3) · [2](voices/lj-speech-en-us/sample-2.mp3) · [3](voices/lj-speech-en-us/sample-3.mp3) | 1565 (31.1 MB) | Piper, en\_US-ljspeech-high, an AI<br>The voice behind it: The LJ Speech Dataset | Public domain |
 | [Thorsten](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/thorsten-1) | German | [1](voices/thorsten-de-de/sample-1.mp3) · [2](voices/thorsten-de-de/sample-2.mp3) · [3](voices/thorsten-de-de/sample-3.mp3) | 1647 (29.0 MB) | Piper, de\_DE-thorsten\_emotional-medium, an AI<br>The voice behind it: Thorsten Müller, Thorsten-Voice | [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 <!-- end of voices -->
 

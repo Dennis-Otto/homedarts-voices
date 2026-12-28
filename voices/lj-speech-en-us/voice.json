@@ -1,0 +1,22 @@
+{
+ "homedarts_voice": 1,
+ "name": "LJ Speech",
+ "language": "en_US",
+ "author": "HomeDarts",
+ "licence": "Public domain",
+ "credit": "The LJ Speech Dataset",
+ "engine": "wyoming",
+ "voice": "en_US-ljspeech-high",
+ "feeling": "lively",
+ "unfiltered": false,
+ "calls": 1565,
+ "size": 31076706,
+ "unpacked": 31050543,
+ "sha256": "4f012069173238b65a9c920fd1fc3497da625831256eedf62f88911aff2e6ff0",
+ "samples": {
+  "sample-1.mp3": "ea3e9416245cfda2b2936f729c2b890385d8b518909305a70665fc27c4400330",
+  "sample-2.mp3": "fb9c7cf59e0176a38926c6f139da2d9b7a5b762552d9686de3e0bb801f7251ef",
+  "sample-3.mp3": "0a539d4ebe6e2e85aee6f6aa248f01c0decd231116a33d667f77f19cd3a30fa4"
+ },
+ "page": "https://github.com/Dennis-Otto/homedarts-voices/releases/tag/ljspeech-1"
+}
