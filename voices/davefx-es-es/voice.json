@@ -9,14 +9,14 @@
  "voice": "es_ES-davefx-medium",
  "feeling": "lively",
  "unfiltered": false,
- "calls": 1419,
- "size": 28519362,
- "unpacked": 28494526,
- "sha256": "a3304ef0c349bb91352bf50c80ade707bfe1030d167854d0969d53dff4ea5b1c",
+ "calls": 1448,
+ "size": 29457681,
+ "unpacked": 29432320,
+ "sha256": "a4b1ac8fc20249e2082ae797c3d62ec9bea00c073b12eddadc7c3f41221d996f",
  "samples": {
   "sample-1.mp3": "2db75e91477ac10473a9b1f5a3f526bca21e2a8e906f51fa1f584e6b7126d1d1",
   "sample-2.mp3": "efd302fa826a554a691c760f96e3523f597bdfa2bfca20f7b91c7d376dd1b196",
   "sample-3.mp3": "863c704b482921c83f8bfbc401a63304ab9d9b3b74c3ab422b8e72aefb8b07ae"
  },
- "page": "https://github.com/Dennis-Otto/homedarts-voices/releases/tag/davefx-1"
+ "page": "https://github.com/Dennis-Otto/homedarts-voices/releases/tag/davefx-2"
 }
