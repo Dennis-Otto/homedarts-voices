@@ -7,6 +7,7 @@ The caller of [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedarts
 <!-- voices -->
 | Voice | Language | Listen | Calls | Who speaks | Licence |
 | --- | --- | --- | --- | --- | --- |
+| [Cori](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/cori-1) | English | [1](voices/cori-en-gb/sample-1.mp3) · [2](voices/cori-en-gb/sample-2.mp3) · [3](voices/cori-en-gb/sample-3.mp3) | 1565 (30.1 MB) | Piper, en\_GB-cori-high, an AI<br>The voice behind it: LibriVox | Public domain |
 | [davefx](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/davefx-1) | Spanish | [1](voices/davefx-es-es/sample-1.mp3) · [2](voices/davefx-es-es/sample-2.mp3) · [3](voices/davefx-es-es/sample-3.mp3) | 1419 (28.5 MB) | Piper, es\_ES-davefx-medium, an AI<br>The voice behind it: davefx, OHF-Voice | [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [LJ Speech](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/ljspeech-1) | English | [1](voices/lj-speech-en-us/sample-1.mp3) · [2](voices/lj-speech-en-us/sample-2.mp3) · [3](voices/lj-speech-en-us/sample-3.mp3) | 1565 (31.1 MB) | Piper, en\_US-ljspeech-high, an AI<br>The voice behind it: The LJ Speech Dataset | Public domain |
 | [Pim](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/pim-1) | Dutch | [1](voices/pim-nl-nl/sample-1.mp3) · [2](voices/pim-nl-nl/sample-2.mp3) · [3](voices/pim-nl-nl/sample-3.mp3) | 1417 (36.4 MB) | Piper, nl\_NL-pim-medium, an AI<br>The voice behind it: Pim, OHF-Voice | [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
