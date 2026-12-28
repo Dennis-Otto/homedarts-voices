@@ -1,0 +1,22 @@
+{
+ "homedarts_voice": 1,
+ "name": "Pim",
+ "language": "nl_NL",
+ "author": "HomeDarts",
+ "licence": "CC0-1.0",
+ "credit": "Pim, OHF-Voice",
+ "engine": "wyoming",
+ "voice": "nl_NL-pim-medium",
+ "feeling": "lively",
+ "unfiltered": false,
+ "calls": 1417,
+ "size": 36420047,
+ "unpacked": 36396160,
+ "sha256": "df145e566d6f50eaa5e30f1ec258acb7e7463d60f82bc663603a8f9c78a7f9d5",
+ "samples": {
+  "sample-1.mp3": "c49d8cf597ce9eb4d3ec4bb29051273505dc44786cf0f4af66d3f5f8eec29a87",
+  "sample-2.mp3": "12c3314a2cbf6c1243857baaddacc1d2e3c87d79f6f3fd94e23909f56db4c48b",
+  "sample-3.mp3": "e150b34d85c7014c732a0a152c66d3703cabd35f23efb9ed4643b6a3890d1b0e"
+ },
+ "page": "https://github.com/Dennis-Otto/homedarts-voices/releases/tag/pim-1"
+}
