@@ -7,6 +7,7 @@ Der Caller von [HomeDarts for Autodarts](https://github.com/Dennis-Otto/homedart
 <!-- voices -->
 | Stimme | Sprache | Hör sie dir an | Ansagen | Wer spricht | Lizenz |
 | --- | --- | --- | --- | --- | --- |
+| [davefx](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/davefx-1) | Spanisch | [1](voices/davefx-es-es/sample-1.mp3) · [2](voices/davefx-es-es/sample-2.mp3) · [3](voices/davefx-es-es/sample-3.mp3) | 1419 (28,5 MB) | Piper, es\_ES-davefx-medium, eine KI<br>Die Stimme dahinter: davefx, OHF-Voice | [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Thorsten](https://github.com/Dennis-Otto/homedarts-voices/releases/tag/thorsten-1) | Deutsch | [1](voices/thorsten-de-de/sample-1.mp3) · [2](voices/thorsten-de-de/sample-2.mp3) · [3](voices/thorsten-de-de/sample-3.mp3) | 1647 (29,0 MB) | Piper, de\_DE-thorsten\_emotional-medium, eine KI<br>Die Stimme dahinter: Thorsten Müller, Thorsten-Voice | [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 <!-- end of voices -->
 
