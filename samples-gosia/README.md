@@ -46,3 +46,11 @@ A click on a title plays the file in your browser.
 ## Where the voice comes from
 
 **An AI speaks here, not a person:** the voice [`pl_PL-gosia-medium`](https://huggingface.co/rhasspy/piper-voices/tree/main/pl/pl_PL/gosia/medium) of [Piper](https://github.com/OHF-Voice/piper1-gpl), trained with recordings of Gosia for OHF-Voice (CC0), from a voice made with the Hi-Fi TTS dataset of NVIDIA ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). HomeDarts recorded the calls with it. The recordings are under CC BY 4.0 as well.
+
+## The numbers 11 to 19 again
+
+Three other ways to say them, each with the same nine numbers: 11, 12, 13, 14, 15, 16, 17, 18, 19.
+
+- [teens-1.mp3](teens-1.mp3): with a small gap in `ɕ tɕ`
+- [teens-2.mp3](teens-2.mp3): cut out of a whole sentence
+- [teens-3.mp3](teens-3.mp3): both together
